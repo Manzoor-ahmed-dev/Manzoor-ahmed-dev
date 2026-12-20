@@ -22,6 +22,20 @@ I'm a Computer Science student passionate about Artificial Intelligence, Machine
 </div>
 
 
+---
+
+<div align="center">
+
+## 📊 GitHub Analytics
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Manzoor-ahmed-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=D6A84B&icon_color=A855F7&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manzoor-ahmed-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=D6A84B&text_color=FFFFFF" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Manzoor-ahmed-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=D6A84B&fire=A855F7&currStreakLabel=D6A84B" />
+
+</div>
+
 
 # 👋 Hi, I'm Manzoor Ahmed
 
