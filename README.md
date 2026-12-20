@@ -1,4 +1,10 @@
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002b,50:6a1b9a,100:d6a84b&height=200&section=header&text=MANZOOR%20AHMED&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Computer%20Science%20Student&descAlignY=60&descSize=16"/>
+
+</div>
+
 # 👋 Hi, I'm Manzoor Ahmed
 
 ### 💻 Computer Science Student | Aspiring AI Engineer
