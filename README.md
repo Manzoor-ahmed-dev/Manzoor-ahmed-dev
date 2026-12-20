@@ -11,6 +11,17 @@
 
 </div>
 
+<div align="center">
+
+### 🚀 Turning Ideas Into Technology
+
+I'm a Computer Science student passionate about Artificial Intelligence, Machine Learning, and Software Development.
+
+**Learn • Build • Experiment • Innovate**
+
+</div>
+
+
 
 # 👋 Hi, I'm Manzoor Ahmed
 
